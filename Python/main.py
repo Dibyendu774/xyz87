@@ -7,4 +7,4 @@ else:
 num = int(input("Enter a Number:"))
 
 a = []
-a.
+b = []
